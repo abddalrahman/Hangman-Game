@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hungman Game</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body> 
+	<div class="hugman-cover"><a href="index.html">Play Again</a></div>
+	<div class="haungman-container">
+		<div class="game-info">
+      <div class="game-name">Hungman</div>
+      <div class="category">       
+          word from: <span></span>
+      </div>
+		</div> 
+		<hr> 
+		<div class="row"> 
+      <div class="hangman-draw">
+        <div class="the-draw">
+          <div class="stand"></div>
+          <div class="hang"></div>
+          <div class="rope"></div>
+          <div class="man">
+            <div class="head"></div>
+            <div class="body"></div>
+            <div class="hands"></div>
+            <div class="legs"></div>
+          </div>
+        </div>
+      </div>
+      <div class="letters"></div>
+		</div>
+		<hr>
+		<div class="letters-guess"></div>
+	</div>
+	
+	<audio id="fail" src="audio/wrong-answer-21-199825.mp3" preload="auto"></audio>
+	<audio id="wronge" src="audio/wronganswer-37702.mp3" preload="auto"></audio>
+    <script src="main.js"></script>
+</body>
+</html>
